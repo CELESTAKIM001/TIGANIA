@@ -1,22 +1,22 @@
-# Baraka Mwenda 2027 — Tigania East (CONCEPT campaign site)
+# Baraka Mwenda 2027 — Tigania East (CONCEPT, mobile-first)
 
-Responsive, interactive, **fully self-contained** (no runtime CDN). Real IEBC Tigania East
-boundary + OSM roads clipped inside it; fictional candidate.
+Poster-style, Kiswahili, **mobile-first** campaign one-pager. Fully self-contained (no CDN at
+run time). Fictional candidate; real IEBC Tigania East boundary + OSM roads clipped inside it.
 
-## Features
-- Hero, story, 6-point agenda, testimonials, join form (demo — stores nothing).
-- **Interactive map**: animated zoom Africa → Kenya → Tigania East, 5 real wards with roads
-  overlaid inside the boundary; hover/tap a ward for its pledge; replay button.
-- Scroll reveals, mobile nav, responsive down to phones.
+## Highlights
+- Full-bleed hero (his face), big name, slogan, sticky WhatsApp + Jiunge bar on phones.
+- **Agano Langu** — 6 plain-language promises (Kazi, Maji, Barabara, Karo, Afya, Soko).
+- **Interactive map** — zoom Africa→Kenya→Tigania East; 5 wards with roads overlaid inside the
+  boundary; tap a ward for its pledge; auto highlight cycle; Rudia (replay).
+- Story, Mashinani (photos), Sauti za Wananchi, Jiunge.
 
 ## Deploy
-Drag this folder onto https://vercel.com/new (or `vercel --prod`). No internet needed at
-run time — d3, topojson, the Africa basemap and all data are in `/assets`.
+Drag this folder onto https://vercel.com/new (or `vercel --prod`). Everything (d3, basemap,
+data, photos) is in /assets.
 
-## Finalise (optional edits)
-- **Ward pledges / manifesto words**: `WARD_PLEDGES` in index.html (script) + the 6 `.pledge` cards.
-- **Photos**: replace files in `/assets` (portrait, elder, rally, youth, market, water, classroom, handshake).
-- **Name / slogan / contacts**: in the markup.
+## Edit
+- Promises / ward pledges: the `.pcard` blocks and `WARD_PLEDGES` in index.html.
+- Photos: replace files in /assets (hero, elder, rally, youth, market, water, classroom).
+- Name / slogan / phone (0702 781 490): in the markup.
 
-Boundaries from uploaded IEBC shapefiles; roads from HOTOSM/OpenStreetMap (ODbL).
-Built by GEOPRAM Technologies.
+Boundaries: IEBC shapefiles. Roads: HOTOSM/OpenStreetMap (ODbL). Built by GEOPRAM Technologies.
