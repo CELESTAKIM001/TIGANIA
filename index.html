@@ -40,7 +40,7 @@ h1,h2,h3{font-family:var(--head);line-height:1;letter-spacing:-.02em}
 .nav{position:sticky;top:0;z-index:90;background:rgba(5,15,46,.97);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,210,26,.28)}
 .nav-in{width:min(1320px,100%);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.5rem 1.1rem;min-height:62px;position:relative}
 .nav-brand{display:flex;align-items:center;gap:.65rem;font-family:var(--disp);color:#fff;font-size:1.15rem;letter-spacing:.04em}
-.flag-sm{width:56px;height:34px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.45))}
+.flag-sm{width:62px;height:auto;aspect-ratio:300/215;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
 .nav-tg{width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);display:grid;place-content:center;gap:5px;cursor:pointer}
 .nav-tg span{display:block;width:22px;height:2.5px;border-radius:2px;background:#fff;transition:.25s}
 .nav.open .nav-tg span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
@@ -81,7 +81,7 @@ h1,h2,h3{font-family:var(--head);line-height:1;letter-spacing:-.02em}
 .btn-ol svg{width:22px;height:22px}
 .portrait{position:relative;z-index:2;display:block;width:min(92%,430px);height:auto;margin:1.1rem auto 0;filter:drop-shadow(0 16px 28px rgba(0,0,0,.5))}
 .flag-big{display:none}
-@keyframes wave{0%,100%{transform:rotate(-2.5deg) skewY(1.5deg)}50%{transform:rotate(1.5deg) skewY(-2deg)}}
+@keyframes wave{0%,100%{transform:rotate(-1.5deg) skewY(.8deg)}50%{transform:rotate(1deg) skewY(-1.2deg)}}
 .hero .kent{position:absolute;left:0;right:0;bottom:0;z-index:5}
 
 /* ticker */
@@ -209,10 +209,10 @@ footer .cr{font-size:.72rem;color:#7c8c80;margin-top:1rem}footer .cr a{color:var
  .portrait{position:absolute;right:clamp(0px,3vw,70px);bottom:0;height:80%;width:auto;max-width:none;margin:0}
 }
 @media(min-width:1100px){
- .hero-in{padding-left:clamp(1.5rem,14vw,250px)}
+ .hero-in{padding-left:clamp(1.5rem,18.5vw,350px)}
  .portrait{height:100%;max-height:780px}
- .flag-big{display:block;position:absolute;z-index:3;left:max(1.5%,calc(50% - 660px + 1.5rem));top:3.5%;width:clamp(150px,12vw,215px);aspect-ratio:200/120;transform-origin:left center;animation:wave 5.5s ease-in-out infinite;filter:drop-shadow(0 12px 18px rgba(0,0,0,.5))}
- .flag-big svg{width:100%;height:100%}
+ .flag-big{display:block;position:absolute;z-index:3;left:max(0px,calc(50% - 700px));top:5%;width:clamp(200px,18vw,320px);aspect-ratio:300/215;transform-origin:left center;animation:wave 6s ease-in-out infinite;filter:drop-shadow(0 16px 20px rgba(0,0,0,.55))}
+ .flag-big svg{width:100%;height:100%;overflow:visible}
 }
 @media(prefers-reduced-motion:reduce){.flag-big{animation:none}.ticker .run{animation-duration:60s}}
 
@@ -231,7 +231,7 @@ footer .cr{font-size:.72rem;color:#7c8c80;margin-top:1rem}footer .cr a{color:var
  .nav-in{padding:.5rem 1.6rem}
  .nav-tg{display:none}
  .nav-brand span{display:none}
- .flag-sm{width:64px;height:38px}
+ .flag-sm{width:78px}
  .nav-menu{position:static;flex-direction:row;align-items:center;gap:1.6rem;padding:0;background:none;border:0;opacity:1;visibility:visible;transform:none;max-height:none;overflow:visible;flex:1;justify-content:center}
  .nav-menu>a,.dd-b{width:auto;padding:.5rem .1rem;border:0;font-size:.9rem;position:relative;white-space:nowrap}
  .nav-menu>a.on::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:2px;background:#22C55E}
@@ -247,23 +247,10 @@ footer .cr{font-size:.72rem;color:#7c8c80;margin-top:1rem}footer .cr a{color:var
 <body>
 <!-- reusable emblem -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <clipPath id="flagwave"><path d="M4 14C40-2 70 30 104 14S166-4 196 12V100C166 84 136 114 102 100S40 84 4 102Z"/></clipPath>
-  <linearGradient id="flagshade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset=".18" stop-color="#fff" stop-opacity=".16"/><stop offset=".38" stop-color="#000" stop-opacity=".22"/><stop offset=".6" stop-color="#fff" stop-opacity=".14"/><stop offset=".8" stop-color="#000" stop-opacity=".24"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>
+  <clipPath id="flagwave"><path d="M0 24C45-8 92 50 150 24S256-6 300 34V182C256 152 208 208 150 184S44 152 0 180Z"/></clipPath>
+  <linearGradient id="flagshade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".14" stop-color="#fff" stop-opacity=".2"/><stop offset=".3" stop-color="#000" stop-opacity=".3"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset=".7" stop-color="#000" stop-opacity=".3"/><stop offset=".88" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
 </defs>
-<symbol id="flag" viewBox="0 0 200 120">
-  <g clip-path="url(#flagwave)">
-    <rect width="200" height="120" fill="#000"/>
-    <rect y="36" width="200" height="7" fill="#fff"/>
-    <rect y="43" width="200" height="34" fill="#C81D25"/>
-    <rect y="77" width="200" height="7" fill="#fff"/>
-    <rect y="84" width="200" height="36" fill="#0A7A3E"/>
-    <g stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M76 22 124 98M124 22 76 98"/></g>
-    <ellipse cx="100" cy="60" rx="17" ry="29" fill="#C81D25" stroke="#000" stroke-width="2.4"/>
-    <ellipse cx="100" cy="60" rx="10" ry="21" fill="#fff" stroke="#000" stroke-width="1.4"/>
-    <ellipse cx="100" cy="60" rx="4.2" ry="11" fill="#000"/>
-    <rect width="200" height="120" fill="url(#flagshade)"/>
-  </g>
-</symbol>
+<symbol id="flag" viewBox="0 0 300 215"><g clip-path="url(#flagwave)"><image href="assets/flag.png" x="-14" y="-30" width="364" height="276" preserveAspectRatio="none" transform="rotate(4 150 110)"/><rect width="300" height="215" fill="url(#flagshade)"/></g></symbol>
 <symbol id="i-people" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.4 2.7-6 6-6s6 2.6 6 6"/><circle cx="17.2" cy="9" r="2.4"/><path d="M16.4 14.2c2.8.2 4.8 2.4 4.8 5.8"/></g></symbol>
 <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
 <symbol id="emblem" viewBox="0 0 100 100">
@@ -284,7 +271,7 @@ footer .cr{font-size:.72rem;color:#7c8c80;margin-top:1rem}footer .cr a{color:var
 
 <nav class="nav" id="nav" aria-label="Menyu kuu">
   <div class="nav-in">
-    <a class="nav-brand" href="#top" aria-label="Nyumbani — Baraka Mwenda"><svg class="flag-sm" aria-hidden="true"><use href="#flag"/></svg><span>BARAKA ’27</span></a>
+    <a class="nav-brand" href="#top" aria-label="Nyumbani — Baraka Mwenda"><svg class="flag-sm" viewBox="0 0 300 215" aria-hidden="true"><use href="#flag"/></svg><span>BARAKA ’27</span></a>
     <button class="nav-tg" id="navtg" type="button" aria-expanded="false" aria-controls="navmenu" aria-label="Fungua menyu"><span></span><span></span><span></span></button>
     <div class="nav-menu" id="navmenu">
       <a class="on" href="#top">Nyumbani</a>
@@ -309,7 +296,7 @@ footer .cr{font-size:.72rem;color:#7c8c80;margin-top:1rem}footer .cr a{color:var
 <header class="hero" id="top">
   <div class="scene" aria-hidden="true"><img src="assets/road.jpg" alt=""></div>
   <div class="halo" aria-hidden="true"></div>
-  <div class="flag-big" aria-hidden="true"><svg><use href="#flag"/></svg></div>
+  <div class="flag-big" aria-hidden="true"><svg viewBox="0 0 300 215"><use href="#flag"/></svg></div>
   <div class="hero-in">
     <h1><span>Maono Mapya.</span><span class="y">Kesho Imara.</span></h1>
     <p class="tagl">Uongozi unaosikiliza. Maono yanayotimiza.<br>Maendeleo yanayomfikia kila mtu.</p>
